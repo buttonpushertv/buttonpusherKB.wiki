@@ -8,7 +8,7 @@ ____
 <a name="getting-started"></a>
 ### What do I need to get started?
 This set of scripts requires a few things:
-  1. Windows (sadly no Mac support yet - but I will be translating much of this setup over to a OSX-compatible platform at some point in the future - using [Keyboard Maestro](https://www.keyboardmaestro.com/main/) most likely, but of course there’s always [HammerSpoon](https://www.hammerspoon.org)... I use both platforms pretty regularly, so it will happen *eventually*.)
+  1. Windows 10 [OSX?](OSX)
   1. [AutoHotKey](https://www.autohotkey.com/) - download the latest stable version
   1. A text editor - [Atom](https://atom.io/), [Notepad++](https://notepad-plus-plus.org/), or [Sublime](https://www.sublimetext.com/) are all great choices.
 
