@@ -1,0 +1,3 @@
+Sadly no Mac OSX support yet - but I will be translating much of this setup over to a OSX-compatible platform at some point in the future - using [Keyboard Maestro](https://www.keyboardmaestro.com/main/) most likely, but of course there’s always [HammerSpoon](https://www.hammerspoon.org)... I use both platforms pretty regularly, so it will happen *eventually*.)
+
+I'll try to post updates here if I make any progress on this front.
