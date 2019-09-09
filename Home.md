@@ -9,4 +9,4 @@ The scripts here represent a destination, of sorts, for this journey I’ve been
 
 Before you dive into this, please be aware that this is super complex. I’ve put a lot of thought into all this. While I’ve tried (and will keep trying) to document and explain what & why I’ve built things the way I have, I don’t know if anyone would want to just take my system and drop it into their own workflow. I present it all here, in its open-source glory so you can pull out the bits that you want for yourself.
 
-[F.A.Q.](faq.md)
+[F.A.Q.](faq)
