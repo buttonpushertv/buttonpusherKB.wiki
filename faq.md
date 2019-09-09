@@ -11,6 +11,7 @@ This set of scripts requires a few things:
   1. Windows 10 - [OSX support?](OSX)
   1. [AutoHotKey](https://www.autohotkey.com/) - download the latest stable version
   1. A text editor - [Atom](https://atom.io/), [Notepad++](https://notepad-plus-plus.org/), or [Sublime](https://www.sublimetext.com/) are all great choices.
+  1. Follow the [Installation Guide](installation-guide) steps and proceed from there.
 
 [Top](#toc)
 ___
