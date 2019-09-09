@@ -1,8 +1,9 @@
+<a name="toc"></a>
 ## F.A.Q.
 1. [What do I need to get started?](#getting-started)
 1. [What gear are you using, Ben?](#bens-gear)
 1. [How do I use these scripts?](#how-to-use)
-
+____
 
 <a name="getting-started"></a>
 ### What do I need to get started?
@@ -11,10 +12,12 @@ This set of scripts requires a few things:
   1. [AutoHotKey](https://www.autohotkey.com/) - download the latest stable version
   1. A text editor - [Atom](https://atom.io/), [Notepad++](https://notepad-plus-plus.org/), or [Sublime](https://www.sublimetext.com/) are all great choices.
 
+[Top](#toc)
+___
 
 <a name="bens-gear"></a>
 ### What gear are you using, Ben?
-At [Post-Op Media] I'm primarily editing on a Windows 10 system with these specs:
+At [Post-Op Media](http://postopmedia.com/) I'm primarily editing on a Windows 10 system with these specs:
   - Intel Core i9-7940X CPU
   - Asus PRIME X299-DELUXE Motherboard
   - GTX 108Ti GPU
@@ -39,7 +42,11 @@ As of September, 2019 I'm using the following keyboards & input devices:
 
 And finally, I use a Sit/Stand desk with a motorized lift mechanism. I am a total convert to this style of desk. And new desk I purchase for the rest of my days will be this style.
 
+[Top](#toc)
+____
 
 <a name="how-to-use"></a>
 ### How do I use these scripts?
 That is a very loaded question. I'd start by following the [Installation Guide](installation-guide). Follow the links at the bottom of that page to learn what the various pieces do and how to go about incorporating them into your own workflow.
+
+[Top](#toc)
