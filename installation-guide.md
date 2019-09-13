@@ -173,52 +173,8 @@ Modify the startup files to work with your system and set things up the way you 
 [Top](#toc)
 ___
 
-### The HotKeys
+## Using The Scripts
 
-[Top](#toc)
-___
+Now that you have it installed, let's go over what my scripts do. Follow the link below:
 
-### General
-
-[Top](#toc)
-___
-
-### App-Specific
-
-[Top](#toc)
-___
-
-### Premiere Pro
-
-[Top](#toc)
-___
-
-### Illustrator
-
-[Top](#toc)
-___
-
-### Making Your Own
-
-[Top](#toc)
-___
-
-### Meta-Concepts
-
-[Top](#toc)
-___
-
-### SCAF Keys
-
-[Top](#toc)
-___
-
-### File Locations
-
-[Top](#toc)
-___
-
-### Left-Side Keyboard Focus
-
-[Top](#toc)
-___
+[Using The Scripts](using-the-scripts.md)
