@@ -35,7 +35,8 @@ ___
 
 If you're doing a deep dive on my setup, then one of the biggest changes I've introduced are the massively reconfigured keyboard setups I use. The one that is most radically changed is the keyboard for Premiere Pro. Here's a peek at my keyboard layout:
 
-![](images/KBF2-PPRO.png)
+
+![](images/KBF2-PPRO-peek.png)
 
 [Top](#toc)
 ___
