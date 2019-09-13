@@ -169,4 +169,4 @@ ___
 
 Now that you have it installed, let's go over what my scripts do. Follow the link below:
 
-[Using The Scripts](using-the-scripts.md)
+[Using The Scripts](using-the-scripts)
