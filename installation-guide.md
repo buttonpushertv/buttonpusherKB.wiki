@@ -10,16 +10,8 @@ Alrighty then...let's get started!
    1. [Scripts](#scripts)
    1. [Apps](#apps)
 1. [Running The Scripts](#running-the-scripts)
-1. [The HotKeys]
-   1. [General] (MASTER-SCRIPT).ahk
-   1. [App-Specific]
-      * [Premiere Pro]
-      * [Illustrator]
-      * [Making Your Own]
-1. [Meta-Concepts]
-   1. [SCAF Keys]
-   1. [File Locations]
-   1. [Left-Side Keyboard Focus]
+1. [Using The Scripts](#using-the-scripts)
+
 
 ___
 
