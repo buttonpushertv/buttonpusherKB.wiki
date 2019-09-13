@@ -9,7 +9,7 @@ Alrighty then...let's get started!
    1. [Location](#location)
    1. [Scripts](#scripts)
    1. [Apps](#apps)
-1. [BAT Files]
+1. [Running The Scripts](#running-the-scripts)
 1. [The HotKeys]
    1. [General] (MASTER-SCRIPT).ahk
    1. [App-Specific]
@@ -137,7 +137,38 @@ All the same rules apply to adding or deleting entries in the `settings.ini` fil
 [Top](#toc)
 ___
 
-### BAT Files
+### Running The Scripts
+
+Finally, in order to get the scripts launched, there are a few ways to go about doing that.
+
+First, you can just double-click on the `MASTER-SCRIPT.ahk` file directly. If you have AutoHotKey installed, it should associate `.AHK` files with AutoHotKey and launch them. You can do the same with the `BPTV-Launcher` script as well.
+
+If you're like me, however, you probably don't want to be bothered with manually clicking on anything to get started. That's where the `BAT-FILES` folder comes in handy. I've left all of the files I use to launch things on my system in the repo - so you can see what I do & how.
+
+On my system at Post-Op Media, I have an encrypted volume (VHD via Bitlocker) that I use to store personal stuff. Now, I want to mount that volume and unlock it for use, but only when I'm the one starting up the system.
+
+The `user_files_VHDMount_to_X.cmd` file does that for me. Essentially, when launched does this:
+1. Ask to be granted Admin access (via UAC)
+2. Run itself over again with that Admin Access
+3. Runs a check to check mounted volumes & log them (I have a lot of Network Mounts)
+4. Check to make sure that the `X:` drive is not mounted. It will warn you if it already exists.
+5. If `X:` is not mounted, it will mount the VHD file and prompt for the password
+6. After mounting & unlocking `X:`, it will launch the `BPTV-Launcher.ahk` script (see above).
+
+My script is based on a couple sources I found - the Admin elevation parts came from [here](https://www.winhelponline.com/blog/automatically-elevate-batch-file-run-administrator/) and the VHD mounting part came from [here](https://www.howtogeek.com/51174/mount-and-unmount-a-vhd-file-in-windows-explorer-via-a-right-click/).
+
+FYI, `.CMD` are pretty much the same thing as `.BAT` files. There are a few minor differences. [Good info here](https://stackoverflow.com/questions/148968/windows-batch-files-bat-vs-cmd). The main reason I've switched over to using `.CMD` is the Elgato StreamDeck - you can't launch `.BAT` files (properly) from a StreamDeck key press. `.CMD` will work though. I did discover that you need to set the working directory (where you launch the script from) to get it to work properly. Here is what the `launch BPTV-LAUNCHER.cmd` contains:
+
+    cd C:\BPTV-KB
+    BPTV-LAUNCHER.ahk
+
+Just a simple `cd` command and then the name of the script to run.
+
+The files that start with `MapDrives` are a work-around I found & modified slightly from [here](https://support.microsoft.com/en-us/help/4471218/mapped-network-drive-may-fail-to-reconnect-in-windows-10-version-1809). They will poll the mapped drives and display that info. I then log that info to a text file which I display in the `user_files_VHDMount_to_X.cmd`. This helped resolve an issue I had been having where Network Mounts would not show up until after boot was complete and I opened an Explorer window. It was odd, but this seems to fix it most of the time.
+
+In order to get things to launch at boot, you just need to pick which file you wish to have auto-launch and put a copy in this folder: `C:\Users\{USERNAME}\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup`. The script `run-at-startup.ahk` is my current autorun at boot. I went the extra step of [compiling it into an exe through AutoHotKey](https://www.autohotkey.com/docs/Scripts.htm#ahk2exe) - this makes it a little more friendly with the other apps that run at boot.
+
+Modify the startup files to work with your system and set things up the way you want.
 
 [Top](#toc)
 ___
