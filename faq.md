@@ -38,7 +38,7 @@ As of September, 2019 I'm using the following keyboards & input devices:
   - KinesisGaming Freestyle
   - Koolertron SMDK-72 Keypad
   - Contour Shuttle Pro 2
-  - Elgato StreamDeck
+  - Elgato [StreamDeck](streamdeck)
   - Wacom Intuos 4M Tablet
 
 And finally, I use a Sit/Stand desk with a motorized lift mechanism. I am a total convert to this style of desk. And new desk I purchase for the rest of my days will be this style.
