@@ -3,6 +3,7 @@ Welcome! This Wiki will try to document my suite of scripts and answer your ques
 ## "I Just Want To Dive In"
 Start with the [Installation Guide](installation-guide) and follow the steps & links from there.
 
+One place you may want to jump directly to is info about my use of the [StreamDeck](streamdeck). 
 ___
 
 ## You have questions...
